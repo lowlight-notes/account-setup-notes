@@ -70,6 +70,7 @@
 - [04 · 双重验证（2FA）](docs/04-two-factor-auth.md)
 - [05 · 安全清单](docs/05-security-checklist.md)
 - [06 · Reddit 账号](docs/06-reddit.md)
+- [07 · Google 账号（未完成）](docs/07-google-account.md)
 - [变更记录](CHANGELOG.md)
 
 ## 还没做的事

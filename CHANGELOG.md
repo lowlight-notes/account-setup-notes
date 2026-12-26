@@ -12,3 +12,7 @@
 - 注册 Reddit 账号 `lowlight-notes`，邮箱验证完成，设置通用头像和简介
 - 寄出 Tuta 测试信并确认到达，SPF/DKIM 认证通过
 - 启用 Reddit 验证器 App 双重验证，备份代码由账号主人离线保存
+- Reddit 头像换成工程师风格徽章，只换 Reddit
+- 尝试注册 Google 账号，卡在手机 QR 设备验证，放弃不绑定真实手机
+- 查看 Apple ID 注册表单，强制手机号，放弃
+- 以台湾地区页面重试 Google 注册，再次卡在手机 QR 设备验证，放弃
