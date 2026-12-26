@@ -25,6 +25,7 @@
 7. 兴趣和社区 onboarding 不选，不加入社区
 8. 设置通用头像和简介：`Research notes, small tools, and build logs.`
 9. 打开个人主页确认登录状态
+10. 启用验证器 App 双重验证，备份代码由账号主人离线保存
 
 注册过程没有使用 Google/Apple 登录，没有填手机号，没有开 Premium。注册后没有发帖、留言、投票、关注或私信。
 
