@@ -9,3 +9,4 @@
 - 发布公开仓库 `account-setup-notes`
 - 启用验证器 App 双重验证，恢复码由账号主人离线保存
 - 完善仓库结构：新增 `docs/` 分篇记录和安全清单
+- 注册 Reddit 账号 `lowlight-notes`，邮箱验证完成，设置通用头像和简介

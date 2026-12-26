@@ -12,6 +12,7 @@
 
 - Tuta Mail：免费版邮箱，收件匣登录已验证
 - GitHub：免费个人账号 `lowlight-notes`，邮箱已验证，登录已验证，验证器 App 双重验证已启用
+- Reddit：账号 `lowlight-notes`，邮箱已验证，登录已验证
 - 两个账号都在同一个隔离浏览器分身中创建和管理，不与主账号环境混用
 - 没有使用付费方案、试用转付费、付款卡或手机号
 
@@ -68,6 +69,7 @@
 - [03 · 个人资料与隐私](docs/03-profile-privacy.md)
 - [04 · 双重验证（2FA）](docs/04-two-factor-auth.md)
 - [05 · 安全清单](docs/05-security-checklist.md)
+- [06 · Reddit 账号](docs/06-reddit.md)
 - [变更记录](CHANGELOG.md)
 
 ## 还没做的事
