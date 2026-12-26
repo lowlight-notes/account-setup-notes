@@ -1,8 +1,15 @@
-# 账号搭建记录：Tuta Mail + GitHub
+# 账号搭建项目包
 
 ![avatar](assets/generic-avatar.png)
 
-这是一个公开的工作记录仓库，用来记录研究笔记、小工具和实际搭建过程。
+这是一个可复用的账号搭建项目包。把整个仓库发给你的 AI 助手（例如 Muse），
+填好 `config.example.yaml` 里的用户名、姓名和生日，助手照着 `PLAYBOOK.md`
+就能自动完成整套账号搭建：邮箱、代码托管、技术社区和社交账号。
+你只需要做两件事：在安全保险库密码卡上生成密码，亲自保存恢复码。
+
+> English summary: A reusable account-setup kit. Hand this repo to your AI assistant,
+> fill in the config, and it follows PLAYBOOK.md to set up the full account stack.
+> You only generate passwords in the secure vault and keep recovery codes offline.
 
 第一篇记录是 2026-12-26 的一次完整链路测试：先注册一个 Tuta Mail 邮箱，再用这个邮箱注册 GitHub，并完成邮箱验证。
 
@@ -72,6 +79,12 @@
 - [06 · Reddit 账号](docs/06-reddit.md)
 - [07 · Google 账号（未完成）](docs/07-google-account.md)
 - [08 · Outlook 账号（未完成）](docs/08-outlook.md)
+- [09 · Proton Mail 邮箱](docs/09-proton-mail.md)
+- [10 · Hacker News 账号](docs/10-hacker-news.md)
+- [11 · Mastodon 账号](docs/11-mastodon.md)
+- [12 · Bluesky 账号](docs/12-bluesky.md)
+- [13 · Discord 账号（未完成）](docs/13-discord.md)
+- [14 · Aster Mail 邮箱](docs/14-aster-mail.md)
 - [变更记录](CHANGELOG.md)
 
 ## 还没做的事

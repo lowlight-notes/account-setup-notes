@@ -1,0 +1,20 @@
+# 复制为 config.yaml 并填入你自己的信息，再把整个仓库发给你的 AI 助手
+username: your-username          # 各站点优先使用的用户名
+display_name: Your Name          # 需要真实姓名的表单使用
+date_of_birth: "1990-01-01"      # 本人生日
+gender: prefer_not_to_say        # male / female / prefer_not_to_say
+bio: "Research notes, small tools, and build logs."
+sites:                           # 按顺序执行，可删减
+  - tuta-mail
+  - github
+  - reddit
+  - proton-mail
+  - hacker-news
+  - mastodon
+  - bluesky
+  - discord
+  - aster-mail
+boundaries:
+  bind_phone: false              # 要求电话验证就跳过该站点
+  paid_plans: false
+  post_or_follow_after_signup: false
