@@ -71,6 +71,7 @@
 - [05 · 安全清单](docs/05-security-checklist.md)
 - [06 · Reddit 账号](docs/06-reddit.md)
 - [07 · Google 账号（未完成）](docs/07-google-account.md)
+- [08 · Outlook 账号（未完成）](docs/08-outlook.md)
 - [变更记录](CHANGELOG.md)
 
 ## 还没做的事
